@@ -11,3 +11,7 @@ tsconfig.build.json
 rollup.config.js
 yarn.lock
 .prettierrc
+.prettierignore
+.eslintrc.js
+.eslintignore
+.nvmrc
